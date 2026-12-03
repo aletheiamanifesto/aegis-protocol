@@ -20,7 +20,7 @@
     "@noir-lang/noir_wasm": "1.0.0",
     "@nomicfoundation/hardhat-toolbox-mocha-ethers": "^4.0.0",
     "dotenv": "^18.0.10",
-    "hardhat": "^3.22.0"
+    "hardhat": "^3.23.0"
   },
   "dependencies": {
     "@openzeppelin/contracts": "^5.0.2"
